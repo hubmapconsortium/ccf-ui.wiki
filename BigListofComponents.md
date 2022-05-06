@@ -3,10 +3,11 @@
 * Coming soon
 
 ## UX Functionality Notes
-* [[Functionality]]
+* [[Probing Sphere]]
 
 ## UI Appearance Notes
-* [[General UI Notes]]
+* [[Component Styling]]
+* [[Probing Sphere]]
 
 ## Atoms
 
