@@ -3,7 +3,7 @@
 * Coming soon
 
 ## UX Functionality Notes
-* [[Probing Sphere]]
+* [[Probing Sphere Radius]]
 
 ## UI Appearance Notes
 * [[Component Styling]]
