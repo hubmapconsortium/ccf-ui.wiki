@@ -7,7 +7,7 @@
 
 ## UI Appearance Notes
 * [[Component Styling]]
-* [[Probing Sphere]]
+* [[Probing Sphere Arrowheads]]
 
 ## Atoms
 
