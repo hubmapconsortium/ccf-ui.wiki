@@ -1,4 +1,4 @@
-# Run Spatial Search
+# Info Modal
 ## Flow
 
 * Demo Video: https://drive.google.com/file/d/1Nmywj_bI2oNWBhIgJ25Oj1o9nws8Am8v/view?usp=sharing
