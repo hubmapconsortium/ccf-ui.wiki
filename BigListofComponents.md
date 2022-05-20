@@ -1,3 +1,5 @@
+# EUI Y4 Spatial Search:
+
 ## Flows
 * [[Run Spatial Search]]
 * [[Info Modal]]
