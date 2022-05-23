@@ -21,10 +21,10 @@ Components necessary for the task defined by the Flow.
 ### Organisms
 
 ### Directives
-* [[KeyboardShortcut]]?
+
 
 ### States
-* [[HistoryState]]
+
 
 ## Surrounding / Contextual Components
 Components that are also in the scene, but not necessary for the core functionality of the flow.
