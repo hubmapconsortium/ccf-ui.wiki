@@ -2,5 +2,5 @@
 
 
 ## Project:
-- EUI Spatial Search
-- HRA (formerly CCF Portal)
+- [EUI Spatial Search](https://github.com/hubmapconsortium/ccf-ui/wiki/EUI-Spatial-Search)
+- [HRA (formerly CCF Portal)](HRA)
