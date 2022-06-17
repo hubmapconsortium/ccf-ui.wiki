@@ -1,6 +1,6 @@
 # HRA Y4
 
-## Flow:
+## Flow
 - Landing Page
 - Global Navigation
 
@@ -8,6 +8,6 @@
 - Font Style Guide
 - Animated Hover Cards
 
-## Resources:
+## Resources
 - HRA Content Tracker
 - HRA Page Descriptions
