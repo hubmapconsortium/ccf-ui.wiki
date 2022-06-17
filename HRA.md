@@ -5,7 +5,7 @@
 - Global Navigation
 
 ## UX/UI Notes
-- Font Style Guide
+- [Font Style Guide](https://github.com/hubmapconsortium/ccf-ui/wiki/Font-Style-Guide)
 - Animated Hover Cards
 
 ## Resources
