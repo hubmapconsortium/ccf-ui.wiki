@@ -5,9 +5,9 @@
 - [Prototype Preview](https://www.figma.com/proto/TtpcTcJNLCxAQiNb2wOA2s/CCF-Portal?page-id=3%3A4&node-id=224%3A3256&scaling=min-zoom&starting-point-node-id=224%3A3256&hide-ui=1)
 
 ## Flow
-- [Landing Page]
-- [Global Navigation]
-- [CCF 2D Reference Object Library]
+- [Landing Page](https://github.com/hubmapconsortium/ccf-ui/wiki/Landing-Page)
+- [Global Navigation]()
+- [CCF 2D Reference Object Library]()
 
 ## UX/UI Notes
 - [Font Style Guide](https://github.com/hubmapconsortium/ccf-ui/wiki/Font-Style-Guide)
