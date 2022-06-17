@@ -3,7 +3,7 @@
 ## Flow
 - [Landing Page]
 - [Global Navigation]
-- [CCF 2D Reference Objects]
+- [CCF 2D Reference Object Library]
 
 ## UX/UI Notes
 - [Font Style Guide](https://github.com/hubmapconsortium/ccf-ui/wiki/Font-Style-Guide)
