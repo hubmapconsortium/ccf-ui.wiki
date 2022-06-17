@@ -7,12 +7,11 @@
 ## Flow
 - [Landing Page](https://github.com/hubmapconsortium/ccf-ui/wiki/Landing-Page)
 - [Global Navigation](https://github.com/hubmapconsortium/ccf-ui/wiki/Global-Navigation)
-- [CCF 2D Reference Object Library]()
+- [CCF 2D Reference Object Library]
 
 ## UX/UI Notes
 - [Font Style Guide](https://github.com/hubmapconsortium/ccf-ui/wiki/Font-Style-Guide)
-- [Dropshadows]
-- [Animated Hover Cards]
+
 
 ## Resources
 - [CCF Portal Redesign Google Drive File](https://drive.google.com/drive/folders/1SVVvLD1MubFs7hzQMnC9kwBxkg-wa2eT)
